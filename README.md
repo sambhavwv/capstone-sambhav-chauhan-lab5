@@ -39,3 +39,5 @@ Product images are loaded from remote Unsplash image URLs, so an internet connec
 
 ## Notes
 This is a static HTML/CSS interface. Product buttons and filter controls are visual UI only; cart and filtering functionality would require JavaScript and/or a backend.
+Name- Sambhav Chauhan
+Roll Number- 2601060237
